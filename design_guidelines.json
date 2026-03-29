@@ -1,0 +1,135 @@
+{
+  "theme": "dark",
+  "archetype": "Swiss & High-Contrast (Dark Tech/SaaS Variant)",
+  "colors": {
+    "background": "#0A0A0A",
+    "surface": "#121212",
+    "surface_glass": "rgba(18, 18, 18, 0.7)",
+    "primary": "#00FF66",
+    "primary_hover": "#33FF85",
+    "secondary": "#FF6B00",
+    "secondary_hover": "#FF8533",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "border": "rgba(255, 255, 255, 0.1)",
+    "glow_green": "rgba(0, 255, 102, 0.15)",
+    "glow_orange": "rgba(255, 107, 0, 0.15)"
+  },
+  "typography": {
+    "heading_font": "Outfit, sans-serif",
+    "body_font": "Manrope, sans-serif",
+    "accent_font": "JetBrains Mono, monospace",
+    "h1": "text-5xl sm:text-6xl lg:text-7xl font-black tracking-tighter leading-none",
+    "h2": "text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight",
+    "h3": "text-2xl sm:text-3xl font-semibold tracking-tight",
+    "body": "text-base sm:text-lg text-[#A1A1AA] leading-relaxed",
+    "overline": "text-xs font-mono uppercase tracking-[0.2em] text-[#00FF66]"
+  },
+  "layout_spacing": {
+    "section_padding": "py-24 md:py-32",
+    "container_padding": "px-6 md:px-12",
+    "gap_standard": "gap-8 md:gap-12",
+    "bento_gap": "gap-4 md:gap-6",
+    "card_padding": "p-8 md:p-10"
+  },
+  "visual_effects": {
+    "glassmorphism": "backdrop-blur-xl bg-[#121212]/70 border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.4)]",
+    "card_border": "border border-white/10 hover:border-[#00FF66]/50 transition-colors duration-300",
+    "tracing_beam": "relative before:absolute before:inset-0 before:-z-10 before:rounded-2xl before:bg-gradient-to-r before:from-[#00FF66] before:to-[#FF6B00] before:p-[1px] before:content-[''] after:absolute after:inset-[1px] after:-z-10 after:rounded-2xl after:bg-[#0A0A0A] after:content-[''] hover:before:blur-md transition-all duration-500",
+    "neon_glow": "drop-shadow-[0_0_15px_rgba(0,255,102,0.4)]",
+    "gradient_text": "bg-clip-text text-transparent bg-gradient-to-r from-[#00FF66] to-[#FF6B00]"
+  },
+  "animation": {
+    "entrance": "framer-motion initial opacity-0 y-10 to opacity-100 y-0 with stagger",
+    "hover_lift": "hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#00FF66]/20 transition-all duration-300",
+    "parallax": "react-spring-parallax or framer-motion useScroll for background elements",
+    "marquee": "react-fast-marquee for testimonials/logos, smooth linear continuous speed"
+  },
+  "components": {
+    "header": {
+      "style": "fixed top-0 w-full z-50 glassmorphism",
+      "logo": "font-heading font-black text-2xl tracking-tighter flex items-center gap-2",
+      "nav_links": "hidden md:flex gap-8 text-sm font-semibold hover:text-[#00FF66] transition-colors",
+      "cta": "bg-[#00FF66] text-black px-6 py-2 rounded-full font-bold hover:bg-[#33FF85] transition-all"
+    },
+    "hero": {
+      "layout": "min-h-[90vh] flex flex-col items-center justify-center text-center relative overflow-hidden pt-20",
+      "background_image": "absolute inset-0 z-0 opacity-30 object-cover w-full h-full mix-blend-screen",
+      "overlay": "absolute inset-0 z-10 bg-gradient-to-b from-[#0A0A0A]/40 via-[#0A0A0A]/80 to-[#0A0A0A]",
+      "content": "relative z-20 max-w-4xl mx-auto flex flex-col items-center gap-8",
+      "stats_row": "flex gap-8 mt-12 pt-8 border-t border-white/10"
+    },
+    "features_bento": {
+      "layout": "grid grid-cols-1 md:grid-cols-4 lg:grid-cols-12 gap-6",
+      "cards": [
+        "col-span-full md:col-span-8 row-span-2 bg-[#121212] border border-white/10 rounded-3xl p-10 relative overflow-hidden hover_lift",
+        "col-span-full md:col-span-4 row-span-1 bg-[#121212] border border-white/10 rounded-3xl p-8 hover_lift",
+        "col-span-full md:col-span-4 row-span-1 bg-[#121212] border border-white/10 rounded-3xl p-8 hover_lift"
+      ],
+      "icon_style": "w-12 h-12 rounded-xl bg-[#00FF66]/10 text-[#00FF66] flex items-center justify-center mb-6"
+    },
+    "pricing": {
+      "layout": "grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto",
+      "card_standard": "bg-[#121212] border border-white/10 rounded-3xl p-8 flex flex-col",
+      "card_pro": "bg-[#121212] rounded-3xl p-8 flex flex-col transform md:-translate-y-4 tracing_beam shadow-2xl shadow-[#00FF66]/20",
+      "price_text": "text-5xl font-black font-heading mt-4 mb-8",
+      "feature_list": "flex flex-col gap-4 mb-8 flex-grow",
+      "button_standard": "w-full py-4 rounded-xl border border-white/20 font-bold hover:bg-white/5 transition-colors",
+      "button_pro": "w-full py-4 rounded-xl bg-[#00FF66] text-black font-bold hover:bg-[#33FF85] transition-colors shadow-[0_0_20px_rgba(0,255,102,0.4)]"
+    },
+    "testimonials": {
+      "layout": "py-24 overflow-hidden relative",
+      "card": "bg-[#121212] border border-white/10 rounded-2xl p-6 min-w-[350px] mx-4 flex flex-col gap-4",
+      "avatar": "w-12 h-12 rounded-full object-cover",
+      "quote": "text-lg text-white font-medium"
+    },
+    "footer": {
+      "layout": "bg-[#050505] pt-24 pb-12 border-t border-white/10",
+      "brand_text": "text-[10vw] font-black leading-none text-white/5 tracking-tighter mt-24 text-center"
+    }
+  },
+  "media": {
+    "images": {
+      "hero_bg": {
+        "url": "https://images.pexels.com/photos/18337624/pexels-photo-18337624.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Abstract neon structures for hero section background, blended with screen/opacity"
+      },
+      "dashboard_mockup": {
+        "url": "https://images.pexels.com/photos/2653362/pexels-photo-2653362.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Dark tech code/dashboard visual for the main feature showcase"
+      },
+      "testimonial_1": {
+        "url": "https://images.unsplash.com/photo-1769636929132-e4e7b50cfac0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwyfHxidXNpbmVzcyUyMG93bmVyJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc0NzgxOTMxfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Emma Thompson"
+      },
+      "testimonial_2": {
+        "url": "https://images.pexels.com/photos/7175990/pexels-photo-7175990.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Carlos Martinez"
+      },
+      "testimonial_3": {
+        "url": "https://images.unsplash.com/photo-1758887261865-a2b89c0f7ac5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMG93bmVyJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc0NzgxOTMxfDA&ixlib=rb-4.1.0&q=85",
+        "description": "David Wilson"
+      },
+      "testimonial_4": {
+        "url": "https://images.pexels.com/photos/5920775/pexels-photo-5920775.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Alex Rodriguez"
+      }
+    }
+  },
+  "icons": {
+    "library": "lucide-react",
+    "instructions": "Use lucide-react for all standard icons (ShoppingCart, Zap, MessageSquare, BarChart, Smartphone, Globe). Size 24px default."
+  },
+  "instructions_to_main_agent": [
+    "This is a Laravel/Inertia.js + React/TypeScript + Tailwind CSS project. Update the components in /app/resources/js/pages/landing-page/components/.",
+    "Do not use generic Inter font for headings. Setup 'Outfit' for headings and 'Manrope' for body in Tailwind config.",
+    "Implement the 'Dark Tech High-Contrast' theme with Black (#0A0A0A), Neon Green (#00FF66), and Vibrant Orange (#FF6B00).",
+    "Add 'framer-motion' (if not already present) for smooth entrance animations, hover lifts, and staggered reveals.",
+    "Add 'react-fast-marquee' for the testimonial and logo sections to create an endless scroll effect.",
+    "Use pure HTML/Tailwind for the marketing layouts. Avoid wrapping standard components in Shadcn unless it's an interactive element (tabs, accordions).",
+    "Implement the Bento Grid for the features section to break away from standard symmetric 3-column layouts.",
+    "Ensure all buttons, links, and forms have data-testid attributes (e.g., data-testid='hero-cta-button').",
+    "Apply the Tracing Beam or glowing border effect to the Pro pricing card to make it pop.",
+    "Add text shadows to headings placed over images or gradients to maintain WCAG contrast."
+  ]
+}
